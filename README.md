@@ -31,8 +31,6 @@ Projects
 - Data Cleaning
 - EDA and Basic Statistics
 - SQL
-## Author
-Ifeanyichukwu Christabel
 - Data Visualisation
 ## Author
 Ifeanyichukwu Christabel
